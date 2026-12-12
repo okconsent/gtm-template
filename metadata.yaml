@@ -1,0 +1,5 @@
+homepage: "https://okconsent.com"
+documentation: "https://okconsent.com/docs/google-tag-manager-cookie-consent/"
+versions:
+  - sha: 0000000000000000000000000000000000000000
+    changeNotes: Initial release.
