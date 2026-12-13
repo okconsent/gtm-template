@@ -22,12 +22,13 @@ explains both ways. This is not legal advice.
 
 ## Install
 
-1. In Tag Manager, open **Templates**, **Tag Templates**, **Search Gallery**
-   and add "OKConsent Consent Banner and Consent Mode" to your workspace. Or
-   download `template.tpl` from
+1. Download `template.tpl` from
    [github.com/okconsent/gtm-template](https://github.com/okconsent/gtm-template)
    and import it: **Templates**, **Tag Templates**, **New**, the ⋮ menu,
-   **Import**.
+   **Import**. Google is reviewing the template for its Community Template
+   Gallery; once it is listed, you can add "OKConsent Consent Banner and
+   Consent Mode" there instead (**Templates**, **Tag Templates**, **Search
+   Gallery**).
 2. **Tags**, **New**, choose the template and enter your site ID.
 3. Trigger: **Consent Initialization - All Pages**, and no other.
 4. Remove any other cookie banner from the container and from the page. Do not

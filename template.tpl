@@ -235,8 +235,7 @@ if (
   return;
 }
 
-// The query is the install source of this template (an entry of the list in
-// packages/schema/src/install-source.ts); the CDN ignores it.
+// The query names this template as the install source; the CDN ignores it.
 const url = baseUrl + '/s/' + siteId + '.js?src=gtm-template';
 if (!queryPermission('inject_script', url)) {
   logToConsole('OKConsent: this template may not load ' + url + '.');
