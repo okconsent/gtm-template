@@ -1,5 +1,7 @@
 homepage: "https://okconsent.com"
 documentation: "https://okconsent.com/docs/google-tag-manager-cookie-consent/"
 versions:
+  - sha: e6896e0bfadae1f80ec9715abbb057deb6584e33
+    changeNotes: Install steps import the template file until the gallery lists it; a code comment is reworded.
   - sha: 3f2f9ea2eab9d9ad40538ad0912b6c0791a905b6
     changeNotes: Initial release.
